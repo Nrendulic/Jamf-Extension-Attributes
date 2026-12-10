@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>User Name</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+# Get the logged in user&#13;
+loggedInUser=$(stat -f "%Su" /dev/console)&#13;
+&#13;
+# Check if the logged in user is "Admin"&#13;
+if [ "$loggedInUser" == "Admin" ]; then&#13;
+  # Exit the script if the logged in user is "Admin"&#13;
+  exit 0&#13;
+else&#13;
+  # Output the logged in user&#13;
+  echo "&lt;result&gt;$loggedInUser&lt;/result&gt;"&#13;
+fi&#13;
+</scriptContentsMac>
+</extensionAttribute>

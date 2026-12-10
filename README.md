@@ -1,0 +1,37 @@
+# Jamf Extension Attributes
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Computer extension attributes (EAs) for Jamf Pro: installed app versions, certificates, MDM and Jamf client state, security tools, Active Directory details and general system information.
+
+## Before you run anything
+
+- **Fill in the placeholders.** Values such as `https://yourinstance.jamfcloud.com`, `user12` or `REDACTED_PASSWORD_2` stand in for your own server, accounts and credentials.
+- **Keep credentials out of scripts.** Prefer Jamf Pro API Roles and Clients with only the privileges a script needs, and pass secrets as script parameters, environment variables or prompts rather than saving them in the file.
+- **Test first.** Run against a test instance or a test Mac before production. Scripts marked *Destructive* delete data.
+
+`.sh` files are the script body for a script-type EA: paste them into **Settings > Computer management > Extension attributes > New**. `.xml` files are EA exports you can import with **Upload**. Each one prints a single `<result>...</result>` line, which Jamf Pro stores at the next inventory update.
+
+## Contents
+
+<!-- CONTENTS:START -->
+### [System-Info](System-Info)
+
+General system information.
+
+| File | What it does |
+|---|---|
+| [`AD_Distinguished_Name.sh`](System-Info/AD_Distinguished_Name.sh) | Report the computer's AD distinguished name |
+| [`Check_For_File_Path.sh`](System-Info/Check_For_File_Path.sh) | Report which of a list of paths exist |
+| [`Check_If_User_Directory_Exists.xml`](System-Info/Check_If_User_Directory_Exists.xml) | Importable EA: user home folder exists |
+| [`Last_10_Reboots.sh`](System-Info/Last_10_Reboots.sh) | Report the last 10 reboots |
+| [`Last_10_Reboots.xml`](System-Info/Last_10_Reboots.xml) | Importable EA: last 10 reboots |
+| [`Last_User.xml`](System-Info/Last_User.xml) | Importable EA: last user to log in |
+| [`Logged_In_User_Name.xml`](System-Info/Logged_In_User_Name.xml) | Importable EA: logged-in user name |
+| [`Uptime.sh`](System-Info/Uptime.sh) | Report the boot time in Jamf Pro date format |
+| [`Uptime.xml`](System-Info/Uptime.xml) | Importable EA: uptime |
+<!-- CONTENTS:END -->
+
+## License
+
+[MIT](LICENSE). Provided as-is, without warranty. These are personal scripts, not official Jamf products.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Last 10 Reboots</displayName>
+<description/>
+<dataType>date</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+# Set the number of reboots to display&#13;
+reboot_count=10&#13;
+&#13;
+# Get the reboot history&#13;
+reboot_history=$(last reboot | grep -v wtmp | head -n $reboot_count)&#13;
+&#13;
+# Convert the history to a Jamf Pro-compatible format&#13;
+output=""&#13;
+while read -r line; do&#13;
+    date=$(echo "$line" | awk '{print $5" "$6" "$7}')&#13;
+    output="$output&lt;reboot&gt;$date&lt;/reboot&gt;"&#13;
+done &lt;&lt;&lt; "$reboot_history"&#13;
+&#13;
+# Output the results&#13;
+echo "&lt;result&gt;$output&lt;/result&gt;"</scriptContentsMac>
+</extensionAttribute>

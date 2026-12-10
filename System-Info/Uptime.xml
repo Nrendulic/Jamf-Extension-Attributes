@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>UpTime</displayName>
+<description/>
+<dataType>date</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+# Get boottime in epoch time, convert to Jamf Pro formatted time and make an extension attribute&#13;
+#&#13;
+# Updated: 2.23.2022 @ Robjschroeder&#13;
+#&#13;
+&#13;
+bootTime=$(sysctl kern.boottime | awk '{print $5}' | tr -d ,)&#13;
+formattedTime=$(date -jf %s $bootTime "+%F %T")&#13;
+echo "&lt;result&gt;${formattedTime}&lt;/result&gt;"&#13;
+&#13;
+exit 0</scriptContentsMac>
+</extensionAttribute>

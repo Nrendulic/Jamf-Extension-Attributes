@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Check If User Directory Exists</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+# Replace 'UserAccountName' with the actual user account name you want to check&#13;
+User="admin"&#13;
+&#13;
+# Check if the home directory for the user exists&#13;
+if [ -d "/Users/$User" ]; then&#13;
+    result="$User Present"&#13;
+else&#13;
+    result="$User Account Does Not Exist"&#13;
+fi&#13;
+&#13;
+# Echo out the result&#13;
+echo "&lt;result&gt;$result&lt;/result&gt;"&#13;
+</scriptContentsMac>
+</extensionAttribute>
