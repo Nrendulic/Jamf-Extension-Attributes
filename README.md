@@ -15,6 +15,14 @@ Computer extension attributes (EAs) for Jamf Pro: installed app versions, certif
 ## Contents
 
 <!-- CONTENTS:START -->
+### [Apps](Apps)
+
+Installed application versions.
+
+| File | What it does |
+|---|---|
+| [`Python3_Installed_Version.sh`](Apps/Python3_Installed_Version.sh) | Report the installed Python 3 version |
+
 ### [System-Info](System-Info)
 
 General system information.
