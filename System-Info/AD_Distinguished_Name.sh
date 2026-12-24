@@ -3,8 +3,8 @@
 # This script queries the distinguished name of the computer from Active Directory
 
 # Ensure the machine is bound to AD
-ad_check=$(dsconfigad -show)
-if [[ "$ad_check" == "" ]]; then
+adCheck=$(dsconfigad -show)
+if [[ "$adCheck" == "" ]]; then
     echo "<result>Not Bound to AD</result>"
     exit 0
 fi
