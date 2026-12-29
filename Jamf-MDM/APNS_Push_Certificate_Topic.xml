@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Push Certificate Topic (As of Last Inventory Update)</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/sh&#13;
+topic=$(/System/Library/PrivateFrameworks/ApplePushService.framework/apsctl status | grep -m1 "com.apple.mgmt.External" | awk '{print $NF}')&#13;
+echo "&lt;result&gt;$topic&lt;/result&gt;"</scriptContentsMac>
+</extensionAttribute>

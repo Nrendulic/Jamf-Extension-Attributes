@@ -36,6 +36,15 @@ Keychain certificates.
 | [`Duplicate_Certificates.sh`](Certificates/Duplicate_Certificates.sh) | Report identical certificates (same SHA-256 fingerprint) |
 | [`Expiring_Certificate.sh`](Certificates/Expiring_Certificate.sh) | Report a certificate's expiry date |
 
+### [Jamf-MDM](Jamf-MDM)
+
+MDM and Jamf client state.
+
+| File | What it does |
+|---|---|
+| [`APNS_Push_Certificate_Topic.sh`](Jamf-MDM/APNS_Push_Certificate_Topic.sh) | Report the APNs topic of the MDM profile |
+| [`APNS_Push_Certificate_Topic.xml`](Jamf-MDM/APNS_Push_Certificate_Topic.xml) | Importable EA: push certificate topic |
+
 ### [System-Info](System-Info)
 
 General system information.
