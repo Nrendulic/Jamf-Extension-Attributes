@@ -32,6 +32,7 @@ Keychain certificates.
 | File | What it does |
 |---|---|
 | [`Check_For_Certificate.sh`](Certificates/Check_For_Certificate.sh) | Report a certificate found by common name |
+| [`Check_For_Installed_Certificate.xml`](Certificates/Check_For_Installed_Certificate.xml) | Importable EA: certificate installed |
 
 ### [System-Info](System-Info)
 

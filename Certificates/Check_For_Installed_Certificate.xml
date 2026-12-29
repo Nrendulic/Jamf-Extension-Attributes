@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Check For Installed Certificate</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+result=$(sudo security find-certificate -c "HAL9000" -a -Z | grep SHA-256)&#13;
+&#13;
+if [[ -n "$result" ]]; then&#13;
+    echo "&lt;result&gt;$result&lt;/result&gt;"&#13;
+else&#13;
+    echo "&lt;result&gt;Certificate not found&lt;/result&gt;"&#13;
+fi</scriptContentsMac>
+</extensionAttribute>
