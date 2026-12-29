@@ -48,6 +48,7 @@ MDM and Jamf client state.
 | [`Jamf_Remote_Assist_GUID.xml`](Jamf-MDM/Jamf_Remote_Assist_GUID.xml) | Importable EA: Jamf Remote Assist GUID |
 | [`Jamf_Remote_Assist_ID.xml`](Jamf-MDM/Jamf_Remote_Assist_ID.xml) | Importable EA: Jamf Remote Assist ID |
 | [`Jamf_Server_URL.xml`](Jamf-MDM/Jamf_Server_URL.xml) | Importable EA: Jamf Pro server URL |
+| [`MDM_Profile_Status_v2.0.xml`](Jamf-MDM/MDM_Profile_Status_v2.0.xml) | Importable EA: MDM profile status |
 
 ### [System-Info](System-Info)
 
