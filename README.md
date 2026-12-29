@@ -44,6 +44,7 @@ MDM and Jamf client state.
 |---|---|
 | [`APNS_Push_Certificate_Topic.sh`](Jamf-MDM/APNS_Push_Certificate_Topic.sh) | Report the APNs topic of the MDM profile |
 | [`APNS_Push_Certificate_Topic.xml`](Jamf-MDM/APNS_Push_Certificate_Topic.xml) | Importable EA: push certificate topic |
+| [`Are_Devices_Communicating.sh`](Jamf-MDM/Are_Devices_Communicating.sh) | Check the last day's mdmclient log for "Unable to create MDM identity" |
 
 ### [System-Info](System-Info)
 
