@@ -22,6 +22,7 @@ Installed application versions.
 | File | What it does |
 |---|---|
 | [`Python3_Installed_Version.sh`](Apps/Python3_Installed_Version.sh) | Report the installed Python 3 version |
+| [`Python3_Version.xml`](Apps/Python3_Version.xml) | Importable EA: Python 3 version |
 
 ### [System-Info](System-Info)
 
