@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensionAttribute>
+  <displayName>Secure Token Status</displayName>
+  <description>Checks if any local user has Secure Token enabled</description>
+  <dataType>string</dataType>
+  <scriptContentsMac>#!/bin/bash
+
+# Get local user accounts with home directories under /Users (ignores system accounts)
+userList=$(dscl . list /Users NFSHomeDirectory | awk '$2 ~ /^\/Users\//' | awk '{print $1}')
+
+hasToken="No Secure Token"
+
+for user in $userList; do
+    tokenStatus=$(sysadminctl -secureTokenStatus "$user" 2&gt;&amp;1)
+    if [[ "$tokenStatus" == *"ENABLED"* ]]; then
+        hasToken="Has Secure Token"
+        break
+    fi
+done
+
+echo "&lt;result&gt;$hasToken&lt;/result&gt;"
+</scriptContentsMac>
+</extensionAttribute>

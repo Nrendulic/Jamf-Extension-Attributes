@@ -63,6 +63,8 @@ Security tools and device state.
 | [`CrowdStrike_Installed_And_Running.xml`](Security/CrowdStrike_Installed_And_Running.xml) | Importable EA: CrowdStrike Falcon installed and running |
 | [`CrowdStrike_Installed_Version_Status.sh`](Security/CrowdStrike_Installed_Version_Status.sh) | Report the CrowdStrike Falcon version and status |
 | [`Firewall_Status.sh`](Security/Firewall_Status.sh) | Report the Application Firewall state |
+| [`Secure_Token_Users.sh`](Security/Secure_Token_Users.sh) | List local users with a Secure Token |
+| [`Secure_Token_Users.xml`](Security/Secure_Token_Users.xml) | Importable EA: Secure Token users |
 
 ### [System-Info](System-Info)
 
