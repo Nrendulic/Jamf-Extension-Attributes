@@ -25,6 +25,14 @@ Installed application versions.
 | [`Python3_Version.xml`](Apps/Python3_Version.xml) | Importable EA: Python 3 version |
 | [`Zoom_Version.sh`](Apps/Zoom_Version.sh) | Report the installed Zoom version |
 
+### [Certificates](Certificates)
+
+Keychain certificates.
+
+| File | What it does |
+|---|---|
+| [`Check_For_Certificate.sh`](Certificates/Check_For_Certificate.sh) | Report a certificate found by common name |
+
 ### [System-Info](System-Info)
 
 General system information.
