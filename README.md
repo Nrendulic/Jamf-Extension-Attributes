@@ -66,6 +66,14 @@ Security tools and device state.
 | [`Secure_Token_Users.sh`](Security/Secure_Token_Users.sh) | List local users with a Secure Token |
 | [`Secure_Token_Users.xml`](Security/Secure_Token_Users.xml) | Importable EA: Secure Token users |
 
+### [Strong-Certificate-Mapping](Strong-Certificate-Mapping)
+
+Collect the AD computer SID for strong certificate mapping (SAN URI).
+
+| File | What it does |
+|---|---|
+| [`AD_Computer_SID_Collection.sh`](Strong-Certificate-Mapping/AD_Computer_SID_Collection.sh) | Policy script: look up the computer's objectSid in AD and cache it |
+
 ### [System-Info](System-Info)
 
 General system information.
