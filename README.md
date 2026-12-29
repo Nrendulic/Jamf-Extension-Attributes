@@ -34,6 +34,7 @@ Keychain certificates.
 | [`Check_For_Certificate.sh`](Certificates/Check_For_Certificate.sh) | Report a certificate found by common name |
 | [`Check_For_Installed_Certificate.xml`](Certificates/Check_For_Installed_Certificate.xml) | Importable EA: certificate installed |
 | [`Duplicate_Certificates.sh`](Certificates/Duplicate_Certificates.sh) | Report identical certificates (same SHA-256 fingerprint) |
+| [`Expiring_Certificate.sh`](Certificates/Expiring_Certificate.sh) | Report a certificate's expiry date |
 
 ### [System-Info](System-Info)
 
