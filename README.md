@@ -51,6 +51,15 @@ MDM and Jamf client state.
 | [`MDM_Profile_Status_v2.0.xml`](Jamf-MDM/MDM_Profile_Status_v2.0.xml) | Importable EA: MDM profile status |
 | [`PI108400_Evidence_Check.xml`](Jamf-MDM/PI108400_Evidence_Check.xml) | Importable EA: check the log for "Unable to create MDM identity" |
 
+### [Security](Security)
+
+Security tools and device state.
+
+| File | What it does |
+|---|---|
+| [`Activation_Lock_Status.sh`](Security/Activation_Lock_Status.sh) | Report whether Activation Lock is on |
+| [`Activation_Lock_Status.xml`](Security/Activation_Lock_Status.xml) | Importable EA: Activation Lock |
+
 ### [System-Info](System-Info)
 
 General system information.

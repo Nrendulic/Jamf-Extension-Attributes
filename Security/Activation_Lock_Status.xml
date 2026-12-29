@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Activation Locked</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+# Check if Activation Lock is enabled&#13;
+if [[ $(profiles status -type enrollment) =~ "Activation Lock: Yes" ]]; then&#13;
+    echo "&lt;result&gt;Enabled&lt;/result&gt;"&#13;
+else&#13;
+    echo "&lt;result&gt;Disabled&lt;/result&gt;"&#13;
+fi</scriptContentsMac>
+</extensionAttribute>
