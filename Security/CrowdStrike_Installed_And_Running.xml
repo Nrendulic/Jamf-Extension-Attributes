@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>CrowdStrike Installed and Running</displayName>
+<description>https://community.jamf.com/t5/jamf-pro/crowdstrike-and-extension-attributes/td-p/285182&#13;
+&#13;
+</description>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/sh&#13;
+&#13;
+# Reports back the customerID: result from the agent_info section of a falconctl stats query&#13;
+&#13;
+result="Not Installed or Running"&#13;
+&#13;
+if [ -e /Applications/Falcon.app/Contents/MacOS/Falcon ]; then&#13;
+	syextNum=$(systemextensionsctl list | awk '/com.crowdstrike.falcon.Agent/ {print $7,$8}' | wc -l) &#13;
+	if [ $syextNum -gt 0 ]; then&#13;
+		result=$(/Applications/Falcon.app/Contents/Resources/falconctl stats | awk '/customerID:/ {print $2}')&#13;
+	fi&#13;
+fi&#13;
+&#13;
+echo "&lt;result&gt;$result&lt;/result&gt;"</scriptContentsMac>
+</extensionAttribute>
