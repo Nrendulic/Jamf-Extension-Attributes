@@ -46,6 +46,7 @@ MDM and Jamf client state.
 | [`APNS_Push_Certificate_Topic.xml`](Jamf-MDM/APNS_Push_Certificate_Topic.xml) | Importable EA: push certificate topic |
 | [`Are_Devices_Communicating.sh`](Jamf-MDM/Are_Devices_Communicating.sh) | Check the last day's mdmclient log for "Unable to create MDM identity" |
 | [`Jamf_Remote_Assist_GUID.xml`](Jamf-MDM/Jamf_Remote_Assist_GUID.xml) | Importable EA: Jamf Remote Assist GUID |
+| [`Jamf_Remote_Assist_ID.xml`](Jamf-MDM/Jamf_Remote_Assist_ID.xml) | Importable EA: Jamf Remote Assist ID |
 
 ### [System-Info](System-Info)
 
