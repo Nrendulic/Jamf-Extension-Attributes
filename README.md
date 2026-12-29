@@ -59,6 +59,7 @@ Security tools and device state.
 |---|---|
 | [`Activation_Lock_Status.sh`](Security/Activation_Lock_Status.sh) | Report whether Activation Lock is on |
 | [`Activation_Lock_Status.xml`](Security/Activation_Lock_Status.xml) | Importable EA: Activation Lock |
+| [`CrowdStrike_Customer_ID.sh`](Security/CrowdStrike_Customer_ID.sh) | Report the CrowdStrike Falcon customer ID |
 
 ### [System-Info](System-Info)
 
