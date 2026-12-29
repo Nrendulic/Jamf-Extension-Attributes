@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Jamf Remote Assist GUID</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+cd /Users/Shared/jamfdata/log/Connect/Service/&#13;
+mostRecentLogFile=$(ls -Art | tail -n 1)&#13;
+&#13;
+#echo "$mostRecentLogFile"&#13;
+&#13;
+connectorID=$(grep -ai "Connector ID : "  $mostRecentLogFile | head -n1)&#13;
+&#13;
+result=$(echo $connectorID | awk '{print $6}')&#13;
+&#13;
+echo "&lt;result&gt;$result&lt;/result&gt;"&#13;
+</scriptContentsMac>
+</extensionAttribute>
