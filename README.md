@@ -73,6 +73,7 @@ Collect the AD computer SID for strong certificate mapping (SAN URI).
 | File | What it does |
 |---|---|
 | [`AD_Computer_SID_Collection.sh`](Strong-Certificate-Mapping/AD_Computer_SID_Collection.sh) | Policy script: look up the computer's objectSid in AD and cache it |
+| [`AD_Computer_SID_EA.sh`](Strong-Certificate-Mapping/AD_Computer_SID_EA.sh) | EA: report the cached computer SID |
 
 ### [System-Info](System-Info)
 
