@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><extensionAttribute>
+<displayName>Server URL</displayName>
+<description/>
+<dataType>string</dataType>
+<scriptContentsMac>#!/bin/bash&#13;
+&#13;
+result=$(/usr/sbin/system_profiler SPConfigurationProfileDataType | /usr/bin/awk '/ServerURL.*ServerURL";$/ {print $NF}' | /usr/bin/sed 's/^"//' | /usr/bin/sed 's/";$//')&#13;
+&#13;
+if [[ -n ${result} ]]; then&#13;
+echo "&lt;result&gt;${result}&lt;/result&gt;"&#13;
+else&#13;
+echo "&lt;result&gt;Server URL not found&lt;/result&gt;"&#13;
+fi&#13;
+exit</scriptContentsMac>
+</extensionAttribute>
